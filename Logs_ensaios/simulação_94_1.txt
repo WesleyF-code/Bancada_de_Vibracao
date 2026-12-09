@@ -1,0 +1,559 @@
+Comando BLE: sweep on
+SWEEP INICIADO: inicio=40.0 fim=94.0 passo=1.0 Hz; estabilizacao=2000 ms; blocos/ponto=3
+BLOCO 1934 | ponto=-1 | fCmd=40.0 | fExc=6.03 Hz | X1=0.0176 mm | X2=0.0154 mm | T=0.874 | fPicoX2=5.86 Hz | RMSa1=0.0046 g | RMSa2=0.0050 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2354 FilaCheia=0
+SWEEP medindo ponto 0: comando 40.00 Hz (PWM=102)
+BLOCO 1935 | ponto=0 | fCmd=40.0 | fExc=7.08 Hz | X1=0.0099 mm | X2=0.0145 mm | T=1.467 | fPicoX2=6.84 Hz | RMSa1=0.0034 g | RMSa2=0.0035 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2355 FilaCheia=0
+BLOCO 1936 | ponto=0 | fCmd=40.0 | fExc=6.15 Hz | X1=0.0147 mm | X2=0.0140 mm | T=0.955 | fPicoX2=5.86 Hz | RMSa1=0.0028 g | RMSa2=0.0026 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2356 FilaCheia=0
+BLOCO 1937 | ponto=0 | fCmd=40.0 | fExc=6.93 Hz | X1=0.0186 mm | X2=0.0170 mm | T=0.915 | fPicoX2=6.84 Hz | RMSa1=0.0032 g | RMSa2=0.0032 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2357 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 0 | ComandoFREQ=40.00 Hz | fExc medida=6.72 Hz | Blocos=3
+X1(mesa)=0.0144 mm | X2(DUT)=0.0152 mm | T=X2/X1=1.055 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1938 | ponto=-1 | fCmd=41.0 | fExc=6.63 Hz | X1=0.0087 mm | X2=0.0112 mm | T=1.281 | fPicoX2=5.86 Hz | RMSa1=0.0037 g | RMSa2=0.0040 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2360 FilaCheia=0
+SWEEP medindo ponto 1: comando 41.00 Hz (PWM=105)
+BLOCO 1939 | ponto=1 | fCmd=41.0 | fExc=6.08 Hz | X1=0.0169 mm | X2=0.0202 mm | T=1.198 | fPicoX2=5.86 Hz | RMSa1=0.0036 g | RMSa2=0.0035 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2361 FilaCheia=0
+BLOCO 1940 | ponto=1 | fCmd=41.0 | fExc=6.23 Hz | X1=0.0118 mm | X2=0.0101 mm | T=0.851 | fPicoX2=5.86 Hz | RMSa1=0.0031 g | RMSa2=0.0030 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2362 FilaCheia=0
+BLOCO 1941 | ponto=1 | fCmd=41.0 | fExc=7.19 Hz | X1=0.0046 mm | X2=0.0057 mm | T=1.228 | fPicoX2=7.81 Hz | RMSa1=0.0023 g | RMSa2=0.0020 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2363 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 1 | ComandoFREQ=41.00 Hz | fExc medida=6.50 Hz | Blocos=3
+X1(mesa)=0.0111 mm | X2(DUT)=0.0120 mm | T=X2/X1=1.079 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1942 | ponto=-1 | fCmd=42.0 | fExc=6.07 Hz | X1=0.0049 mm | X2=0.0067 mm | T=1.358 | fPicoX2=5.86 Hz | RMSa1=0.0025 g | RMSa2=0.0023 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2366 FilaCheia=0
+SWEEP medindo ponto 2: comando 42.00 Hz (PWM=107)
+BLOCO 1943 | ponto=2 | fCmd=42.0 | fExc=6.02 Hz | X1=0.0053 mm | X2=0.0045 mm | T=0.839 | fPicoX2=5.86 Hz | RMSa1=0.0024 g | RMSa2=0.0023 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2367 FilaCheia=0
+BLOCO 1944 | ponto=2 | fCmd=42.0 | fExc=5.96 Hz | X1=0.0041 mm | X2=0.0025 mm | T=0.613 | fPicoX2=5.86 Hz | RMSa1=0.0025 g | RMSa2=0.0023 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2368 FilaCheia=0
+BLOCO 1945 | ponto=2 | fCmd=42.0 | fExc=6.20 Hz | X1=0.0358 mm | X2=0.0366 mm | T=1.023 | fPicoX2=5.86 Hz | RMSa1=0.0051 g | RMSa2=0.0054 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2369 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 2 | ComandoFREQ=42.00 Hz | fExc medida=6.06 Hz | Blocos=3
+X1(mesa)=0.0151 mm | X2(DUT)=0.0145 mm | T=X2/X1=0.965 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1946 | ponto=-1 | fCmd=43.0 | fExc=6.54 Hz | X1=0.0227 mm | X2=0.0207 mm | T=0.909 | fPicoX2=5.86 Hz | RMSa1=0.0049 g | RMSa2=0.0051 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2372 FilaCheia=0
+SWEEP medindo ponto 3: comando 43.00 Hz (PWM=110)
+BLOCO 1947 | ponto=3 | fCmd=43.0 | fExc=6.18 Hz | X1=0.0155 mm | X2=0.0173 mm | T=1.122 | fPicoX2=5.86 Hz | RMSa1=0.0040 g | RMSa2=0.0039 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2373 FilaCheia=0
+BLOCO 1948 | ponto=3 | fCmd=43.0 | fExc=6.08 Hz | X1=0.0822 mm | X2=0.0892 mm | T=1.086 | fPicoX2=5.86 Hz | RMSa1=0.0098 g | RMSa2=0.0102 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2374 FilaCheia=0
+BLOCO 1949 | ponto=3 | fCmd=43.0 | fExc=7.17 Hz | X1=0.0187 mm | X2=0.0195 mm | T=1.044 | fPicoX2=6.84 Hz | RMSa1=0.0040 g | RMSa2=0.0042 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2375 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 3 | ComandoFREQ=43.00 Hz | fExc medida=6.48 Hz | Blocos=3
+X1(mesa)=0.0388 mm | X2(DUT)=0.0420 mm | T=X2/X1=1.084 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1950 | ponto=-1 | fCmd=44.0 | fExc=7.03 Hz | X1=0.0098 mm | X2=0.0120 mm | T=1.234 | fPicoX2=6.84 Hz | RMSa1=0.0026 g | RMSa2=0.0026 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2378 FilaCheia=0
+SWEEP medindo ponto 4: comando 44.00 Hz (PWM=112)
+BLOCO 1951 | ponto=4 | fCmd=44.0 | fExc=6.97 Hz | X1=0.0194 mm | X2=0.0221 mm | T=1.139 | fPicoX2=6.84 Hz | RMSa1=0.0034 g | RMSa2=0.0034 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2379 FilaCheia=0
+BLOCO 1952 | ponto=4 | fCmd=44.0 | fExc=6.00 Hz | X1=0.0077 mm | X2=0.0040 mm | T=0.514 | fPicoX2=6.84 Hz | RMSa1=0.0023 g | RMSa2=0.0022 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2380 FilaCheia=0
+BLOCO 1953 | ponto=4 | fCmd=44.0 | fExc=6.74 Hz | X1=0.0122 mm | X2=0.0130 mm | T=1.066 | fPicoX2=6.84 Hz | RMSa1=0.0025 g | RMSa2=0.0024 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2381 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 4 | ComandoFREQ=44.00 Hz | fExc medida=6.57 Hz | Blocos=3
+X1(mesa)=0.0131 mm | X2(DUT)=0.0130 mm | T=X2/X1=0.994 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1954 | ponto=-1 | fCmd=45.0 | fExc=7.22 Hz | X1=0.0081 mm | X2=0.0083 mm | T=1.025 | fPicoX2=6.84 Hz | RMSa1=0.0025 g | RMSa2=0.0021 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2384 FilaCheia=0
+SWEEP medindo ponto 5: comando 45.00 Hz (PWM=115)
+BLOCO 1955 | ponto=5 | fCmd=45.0 | fExc=6.82 Hz | X1=0.0039 mm | X2=0.0041 mm | T=1.068 | fPicoX2=5.86 Hz | RMSa1=0.0024 g | RMSa2=0.0021 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2385 FilaCheia=0
+BLOCO 1956 | ponto=5 | fCmd=45.0 | fExc=6.53 Hz | X1=0.0122 mm | X2=0.0166 mm | T=1.359 | fPicoX2=6.84 Hz | RMSa1=0.0026 g | RMSa2=0.0028 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2386 FilaCheia=0
+BLOCO 1957 | ponto=5 | fCmd=45.0 | fExc=6.74 Hz | X1=0.0154 mm | X2=0.0172 mm | T=1.115 | fPicoX2=6.84 Hz | RMSa1=0.0027 g | RMSa2=0.0028 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2387 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 5 | ComandoFREQ=45.00 Hz | fExc medida=6.70 Hz | Blocos=3
+X1(mesa)=0.0105 mm | X2(DUT)=0.0126 mm | T=X2/X1=1.204 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1958 | ponto=-1 | fCmd=46.0 | fExc=6.05 Hz | X1=0.0429 mm | X2=0.0412 mm | T=0.961 | fPicoX2=5.86 Hz | RMSa1=0.1851 g | RMSa2=0.0740 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2390 FilaCheia=0
+SWEEP medindo ponto 6: comando 46.00 Hz (PWM=117)
+BLOCO 1959 | ponto=6 | fCmd=46.0 | fExc=35.86 Hz | X1=0.0452 mm | X2=0.0083 mm | T=0.184 | fPicoX2=7.81 Hz | RMSa1=0.3327 g | RMSa2=0.1651 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2391 FilaCheia=0
+BLOCO 1960 | ponto=6 | fCmd=46.0 | fExc=6.34 Hz | X1=0.0515 mm | X2=0.0267 mm | T=0.519 | fPicoX2=5.86 Hz | RMSa1=0.3008 g | RMSa2=0.1356 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2392 FilaCheia=0
+BLOCO 1961 | ponto=6 | fCmd=46.0 | fExc=6.54 Hz | X1=0.0481 mm | X2=0.0222 mm | T=0.462 | fPicoX2=5.86 Hz | RMSa1=0.3119 g | RMSa2=0.1504 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2393 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 6 | ComandoFREQ=46.00 Hz | fExc medida=16.25 Hz | Blocos=3
+X1(mesa)=0.0483 mm | X2(DUT)=0.0191 mm | T=X2/X1=0.395 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1962 | ponto=-1 | fCmd=47.0 | fExc=36.32 Hz | X1=0.0467 mm | X2=0.0076 mm | T=0.163 | fPicoX2=5.86 Hz | RMSa1=0.3509 g | RMSa2=0.1930 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2396 FilaCheia=0
+SWEEP medindo ponto 7: comando 47.00 Hz (PWM=120)
+BLOCO 1963 | ponto=7 | fCmd=47.0 | fExc=36.39 Hz | X1=0.0474 mm | X2=0.0068 mm | T=0.143 | fPicoX2=5.86 Hz | RMSa1=0.3719 g | RMSa2=0.1961 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2397 FilaCheia=0
+BLOCO 1964 | ponto=7 | fCmd=47.0 | fExc=6.12 Hz | X1=0.0513 mm | X2=0.0553 mm | T=1.078 | fPicoX2=5.86 Hz | RMSa1=0.3731 g | RMSa2=0.1941 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2398 FilaCheia=0
+BLOCO 1965 | ponto=7 | fCmd=47.0 | fExc=36.63 Hz | X1=0.0489 mm | X2=0.0070 mm | T=0.142 | fPicoX2=5.86 Hz | RMSa1=0.3679 g | RMSa2=0.1924 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2399 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 7 | ComandoFREQ=47.00 Hz | fExc medida=26.38 Hz | Blocos=3
+X1(mesa)=0.0492 mm | X2(DUT)=0.0230 mm | T=X2/X1=0.468 | INVALIDO (X1 baixo)
+---------------------------------
+BLOCO 1966 | ponto=-1 | fCmd=48.0 | fExc=6.82 Hz | X1=0.0793 mm | X2=0.0513 mm | T=0.648 | fPicoX2=7.81 Hz | RMSa1=0.4144 g | RMSa2=0.2185 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2402 FilaCheia=0
+SWEEP medindo ponto 8: comando 48.00 Hz (PWM=122)
+BLOCO 1967 | ponto=8 | fCmd=48.0 | fExc=37.81 Hz | X1=0.0535 mm | X2=0.0062 mm | T=0.116 | fPicoX2=5.86 Hz | RMSa1=0.4218 g | RMSa2=0.2250 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2403 FilaCheia=0
+BLOCO 1968 | ponto=8 | fCmd=48.0 | fExc=37.97 Hz | X1=0.0553 mm | X2=0.0063 mm | T=0.114 | fPicoX2=6.84 Hz | RMSa1=0.4213 g | RMSa2=0.2235 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2404 FilaCheia=0
+BLOCO 1969 | ponto=8 | fCmd=48.0 | fExc=38.10 Hz | X1=0.0546 mm | X2=0.0061 mm | T=0.112 | fPicoX2=5.86 Hz | RMSa1=0.4188 g | RMSa2=0.2228 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2405 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 8 | ComandoFREQ=48.00 Hz | fExc medida=37.96 Hz | Blocos=3
+X1(mesa)=0.0545 mm | X2(DUT)=0.0062 mm | T=X2/X1=0.114 | VALIDO
+---------------------------------
+BLOCO 1970 | ponto=-1 | fCmd=49.0 | fExc=6.07 Hz | X1=0.0856 mm | X2=0.0823 mm | T=0.961 | fPicoX2=7.81 Hz | RMSa1=0.4885 g | RMSa2=0.2558 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2408 FilaCheia=0
+SWEEP medindo ponto 9: comando 49.00 Hz (PWM=125)
+BLOCO 1971 | ponto=9 | fCmd=49.0 | fExc=6.57 Hz | X1=0.0681 mm | X2=0.0256 mm | T=0.376 | fPicoX2=9.77 Hz | RMSa1=0.4957 g | RMSa2=0.2604 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2409 FilaCheia=0
+BLOCO 1972 | ponto=9 | fCmd=49.0 | fExc=39.00 Hz | X1=0.0584 mm | X2=0.0068 mm | T=0.117 | fPicoX2=5.86 Hz | RMSa1=0.5130 g | RMSa2=0.2675 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2410 FilaCheia=0
+BLOCO 1973 | ponto=9 | fCmd=49.0 | fExc=6.59 Hz | X1=0.1084 mm | X2=0.0605 mm | T=0.558 | fPicoX2=8.79 Hz | RMSa1=0.5215 g | RMSa2=0.2671 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2411 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 9 | ComandoFREQ=49.00 Hz | fExc medida=17.39 Hz | Blocos=3
+X1(mesa)=0.0783 mm | X2(DUT)=0.0310 mm | T=X2/X1=0.396 | VALIDO
+---------------------------------
+BLOCO 1974 | ponto=-1 | fCmd=50.0 | fExc=40.36 Hz | X1=0.0659 mm | X2=0.0084 mm | T=0.128 | fPicoX2=6.84 Hz | RMSa1=0.5793 g | RMSa2=0.2909 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2414 FilaCheia=0
+SWEEP medindo ponto 10: comando 50.00 Hz (PWM=128)
+BLOCO 1975 | ponto=10 | fCmd=50.0 | fExc=6.40 Hz | X1=0.1205 mm | X2=0.0558 mm | T=0.463 | fPicoX2=5.86 Hz | RMSa1=0.6082 g | RMSa2=0.3002 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2415 FilaCheia=0
+BLOCO 1976 | ponto=10 | fCmd=50.0 | fExc=41.16 Hz | X1=0.0688 mm | X2=0.0092 mm | T=0.134 | fPicoX2=5.86 Hz | RMSa1=0.6059 g | RMSa2=0.3039 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2416 FilaCheia=0
+BLOCO 1977 | ponto=10 | fCmd=50.0 | fExc=40.81 Hz | X1=0.0656 mm | X2=0.0081 mm | T=0.124 | fPicoX2=5.86 Hz | RMSa1=0.6013 g | RMSa2=0.2861 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2417 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 10 | ComandoFREQ=50.00 Hz | fExc medida=29.46 Hz | Blocos=3
+X1(mesa)=0.0850 mm | X2(DUT)=0.0244 mm | T=X2/X1=0.287 | VALIDO
+---------------------------------
+BLOCO 1978 | ponto=-1 | fCmd=51.0 | fExc=41.76 Hz | X1=0.0694 mm | X2=0.0056 mm | T=0.081 | fPicoX2=6.84 Hz | RMSa1=0.6359 g | RMSa2=0.3018 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2420 FilaCheia=0
+SWEEP medindo ponto 11: comando 51.00 Hz (PWM=130)
+BLOCO 1979 | ponto=11 | fCmd=51.0 | fExc=42.31 Hz | X1=0.0736 mm | X2=0.0058 mm | T=0.079 | fPicoX2=5.86 Hz | RMSa1=0.6192 g | RMSa2=0.3004 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2421 FilaCheia=0
+BLOCO 1980 | ponto=11 | fCmd=51.0 | fExc=42.27 Hz | X1=0.0719 mm | X2=0.0078 mm | T=0.108 | fPicoX2=5.86 Hz | RMSa1=0.6154 g | RMSa2=0.2972 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2422 FilaCheia=0
+BLOCO 1981 | ponto=11 | fCmd=51.0 | fExc=6.19 Hz | X1=0.0793 mm | X2=0.1071 mm | T=1.350 | fPicoX2=5.86 Hz | RMSa1=0.6138 g | RMSa2=0.3036 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2423 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 11 | ComandoFREQ=51.00 Hz | fExc medida=30.26 Hz | Blocos=3
+X1(mesa)=0.0749 mm | X2(DUT)=0.0402 mm | T=X2/X1=0.537 | VALIDO
+---------------------------------
+BLOCO 1982 | ponto=-1 | fCmd=52.0 | fExc=43.54 Hz | X1=0.0799 mm | X2=0.0060 mm | T=0.075 | fPicoX2=6.84 Hz | RMSa1=0.6596 g | RMSa2=0.3095 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2426 FilaCheia=0
+SWEEP medindo ponto 12: comando 52.00 Hz (PWM=133)
+BLOCO 1983 | ponto=12 | fCmd=52.0 | fExc=43.99 Hz | X1=0.0779 mm | X2=0.0159 mm | T=0.203 | fPicoX2=5.86 Hz | RMSa1=0.8515 g | RMSa2=0.4147 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2427 FilaCheia=0
+BLOCO 1984 | ponto=12 | fCmd=52.0 | fExc=6.13 Hz | X1=0.1293 mm | X2=0.0911 mm | T=0.705 | fPicoX2=5.86 Hz | RMSa1=0.8373 g | RMSa2=0.4017 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2428 FilaCheia=0
+BLOCO 1985 | ponto=12 | fCmd=52.0 | fExc=6.30 Hz | X1=0.1415 mm | X2=0.0621 mm | T=0.439 | fPicoX2=5.86 Hz | RMSa1=0.8403 g | RMSa2=0.4087 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2429 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 12 | ComandoFREQ=52.00 Hz | fExc medida=18.81 Hz | Blocos=3
+X1(mesa)=0.1162 mm | X2(DUT)=0.0564 mm | T=X2/X1=0.485 | VALIDO
+---------------------------------
+BLOCO 1986 | ponto=-1 | fCmd=53.0 | fExc=6.69 Hz | X1=0.0958 mm | X2=0.1069 mm | T=1.116 | fPicoX2=5.86 Hz | RMSa1=0.8273 g | RMSa2=0.4062 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2432 FilaCheia=0
+SWEEP medindo ponto 13: comando 53.00 Hz (PWM=135)
+BLOCO 1987 | ponto=13 | fCmd=53.0 | fExc=6.33 Hz | X1=0.1953 mm | X2=0.1352 mm | T=0.692 | fPicoX2=5.86 Hz | RMSa1=0.8885 g | RMSa2=0.4451 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2433 FilaCheia=0
+BLOCO 1988 | ponto=13 | fCmd=53.0 | fExc=45.09 Hz | X1=0.0821 mm | X2=0.0055 mm | T=0.067 | fPicoX2=5.86 Hz | RMSa1=0.8765 g | RMSa2=0.4368 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2434 FilaCheia=0
+BLOCO 1989 | ponto=13 | fCmd=53.0 | fExc=6.37 Hz | X1=0.1572 mm | X2=0.0725 mm | T=0.461 | fPicoX2=5.86 Hz | RMSa1=0.8906 g | RMSa2=0.4492 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2435 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 13 | ComandoFREQ=53.00 Hz | fExc medida=19.26 Hz | Blocos=3
+X1(mesa)=0.1449 mm | X2(DUT)=0.0711 mm | T=X2/X1=0.491 | VALIDO
+---------------------------------
+BLOCO 1990 | ponto=-1 | fCmd=54.0 | fExc=46.01 Hz | X1=0.0833 mm | X2=0.0067 mm | T=0.081 | fPicoX2=5.86 Hz | RMSa1=0.9708 g | RMSa2=0.5139 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2438 FilaCheia=0
+SWEEP medindo ponto 14: comando 54.00 Hz (PWM=138)
+BLOCO 1991 | ponto=14 | fCmd=54.0 | fExc=6.03 Hz | X1=0.1547 mm | X2=0.1047 mm | T=0.677 | fPicoX2=7.81 Hz | RMSa1=0.9570 g | RMSa2=0.5078 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2439 FilaCheia=0
+BLOCO 1992 | ponto=14 | fCmd=54.0 | fExc=8.79 Hz | X1=0.1381 mm | X2=0.0564 mm | T=0.408 | fPicoX2=5.86 Hz | RMSa1=0.8763 g | RMSa2=0.4180 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2440 FilaCheia=0
+BLOCO 1993 | ponto=14 | fCmd=54.0 | fExc=46.22 Hz | X1=0.0851 mm | X2=0.0031 mm | T=0.036 | fPicoX2=5.86 Hz | RMSa1=0.8539 g | RMSa2=0.4194 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2441 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 14 | ComandoFREQ=54.00 Hz | fExc medida=20.34 Hz | Blocos=3
+X1(mesa)=0.1260 mm | X2(DUT)=0.0547 mm | T=X2/X1=0.434 | VALIDO
+---------------------------------
+BLOCO 1994 | ponto=-1 | fCmd=55.0 | fExc=6.20 Hz | X1=0.1530 mm | X2=0.0669 mm | T=0.437 | fPicoX2=6.84 Hz | RMSa1=0.9040 g | RMSa2=0.4472 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2444 FilaCheia=0
+SWEEP medindo ponto 15: comando 55.00 Hz (PWM=140)
+BLOCO 1995 | ponto=15 | fCmd=55.0 | fExc=6.35 Hz | X1=0.1011 mm | X2=0.0783 mm | T=0.775 | fPicoX2=5.86 Hz | RMSa1=0.9343 g | RMSa2=0.4840 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2445 FilaCheia=0
+BLOCO 1996 | ponto=15 | fCmd=55.0 | fExc=6.36 Hz | X1=0.2282 mm | X2=0.0803 mm | T=0.352 | fPicoX2=5.86 Hz | RMSa1=0.9365 g | RMSa2=0.4784 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2446 FilaCheia=0
+BLOCO 1997 | ponto=15 | fCmd=55.0 | fExc=46.82 Hz | X1=0.0887 mm | X2=0.0058 mm | T=0.066 | fPicoX2=7.81 Hz | RMSa1=0.9568 g | RMSa2=0.4998 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2447 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 15 | ComandoFREQ=55.00 Hz | fExc medida=19.84 Hz | Blocos=3
+X1(mesa)=0.1394 mm | X2(DUT)=0.0548 mm | T=X2/X1=0.393 | VALIDO
+---------------------------------
+BLOCO 1998 | ponto=-1 | fCmd=56.0 | fExc=47.82 Hz | X1=0.0937 mm | X2=0.0074 mm | T=0.079 | fPicoX2=5.86 Hz | RMSa1=0.9802 g | RMSa2=0.5156 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2450 FilaCheia=0
+SWEEP medindo ponto 16: comando 56.00 Hz (PWM=143)
+BLOCO 1999 | ponto=16 | fCmd=56.0 | fExc=48.17 Hz | X1=0.0971 mm | X2=0.0065 mm | T=0.067 | fPicoX2=5.86 Hz | RMSa1=1.0087 g | RMSa2=0.5402 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2451 FilaCheia=0
+BLOCO 2000 | ponto=16 | fCmd=56.0 | fExc=48.23 Hz | X1=0.0953 mm | X2=0.0059 mm | T=0.062 | fPicoX2=6.84 Hz | RMSa1=1.0042 g | RMSa2=0.5393 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2452 FilaCheia=0
+BLOCO 2001 | ponto=16 | fCmd=56.0 | fExc=48.02 Hz | X1=0.0973 mm | X2=0.0090 mm | T=0.093 | fPicoX2=5.86 Hz | RMSa1=1.0320 g | RMSa2=0.5768 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2453 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 16 | ComandoFREQ=56.00 Hz | fExc medida=48.14 Hz | Blocos=3
+X1(mesa)=0.0966 mm | X2(DUT)=0.0072 mm | T=X2/X1=0.074 | VALIDO
+---------------------------------
+BLOCO 2002 | ponto=-1 | fCmd=57.0 | fExc=48.83 Hz | X1=0.1003 mm | X2=0.0104 mm | T=0.104 | fPicoX2=5.86 Hz | RMSa1=1.0225 g | RMSa2=0.5311 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2456 FilaCheia=0
+SWEEP medindo ponto 17: comando 57.00 Hz (PWM=145)
+BLOCO 2003 | ponto=17 | fCmd=57.0 | fExc=6.77 Hz | X1=0.1391 mm | X2=0.1592 mm | T=1.145 | fPicoX2=5.86 Hz | RMSa1=1.0343 g | RMSa2=0.5780 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2457 FilaCheia=0
+BLOCO 2004 | ponto=17 | fCmd=57.0 | fExc=48.66 Hz | X1=0.0984 mm | X2=0.0109 mm | T=0.111 | fPicoX2=5.86 Hz | RMSa1=1.0044 g | RMSa2=0.5516 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2458 FilaCheia=0
+BLOCO 2005 | ponto=17 | fCmd=57.0 | fExc=48.83 Hz | X1=0.0988 mm | X2=0.0110 mm | T=0.112 | fPicoX2=5.86 Hz | RMSa1=1.0234 g | RMSa2=0.5629 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2459 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 17 | ComandoFREQ=57.00 Hz | fExc medida=34.75 Hz | Blocos=3
+X1(mesa)=0.1121 mm | X2(DUT)=0.0604 mm | T=X2/X1=0.538 | VALIDO
+---------------------------------
+BLOCO 2006 | ponto=-1 | fCmd=58.0 | fExc=49.87 Hz | X1=0.1069 mm | X2=0.0119 mm | T=0.111 | fPicoX2=5.86 Hz | RMSa1=1.0718 g | RMSa2=0.5663 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2462 FilaCheia=0
+SWEEP medindo ponto 18: comando 58.00 Hz (PWM=148)
+BLOCO 2007 | ponto=18 | fCmd=58.0 | fExc=49.96 Hz | X1=0.1062 mm | X2=0.0113 mm | T=0.106 | fPicoX2=6.84 Hz | RMSa1=1.0832 g | RMSa2=0.5519 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2463 FilaCheia=0
+BLOCO 2008 | ponto=18 | fCmd=58.0 | fExc=5.97 Hz | X1=0.1997 mm | X2=0.0663 mm | T=0.332 | fPicoX2=5.86 Hz | RMSa1=1.0850 g | RMSa2=0.5273 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2464 FilaCheia=0
+BLOCO 2009 | ponto=18 | fCmd=58.0 | fExc=6.38 Hz | X1=0.2313 mm | X2=0.0666 mm | T=0.288 | fPicoX2=6.84 Hz | RMSa1=1.0721 g | RMSa2=0.5147 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2465 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 18 | ComandoFREQ=58.00 Hz | fExc medida=20.77 Hz | Blocos=3
+X1(mesa)=0.1790 mm | X2(DUT)=0.0481 mm | T=X2/X1=0.268 | VALIDO
+---------------------------------
+BLOCO 2010 | ponto=-1 | fCmd=59.0 | fExc=7.34 Hz | X1=0.2168 mm | X2=0.0630 mm | T=0.291 | fPicoX2=8.79 Hz | RMSa1=1.1036 g | RMSa2=0.5355 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2468 FilaCheia=0
+SWEEP medindo ponto 19: comando 59.00 Hz (PWM=150)
+BLOCO 2011 | ponto=19 | fCmd=59.0 | fExc=50.65 Hz | X1=0.1114 mm | X2=0.0142 mm | T=0.128 | fPicoX2=10.74 Hz | RMSa1=1.1070 g | RMSa2=0.5347 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2469 FilaCheia=0
+BLOCO 2012 | ponto=19 | fCmd=59.0 | fExc=7.83 Hz | X1=0.1433 mm | X2=0.1041 mm | T=0.726 | fPicoX2=5.86 Hz | RMSa1=1.1059 g | RMSa2=0.5351 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2470 FilaCheia=0
+BLOCO 2013 | ponto=19 | fCmd=59.0 | fExc=6.55 Hz | X1=0.1645 mm | X2=0.0846 mm | T=0.514 | fPicoX2=5.86 Hz | RMSa1=1.0988 g | RMSa2=0.5432 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2471 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 19 | ComandoFREQ=59.00 Hz | fExc medida=21.68 Hz | Blocos=3
+X1(mesa)=0.1397 mm | X2(DUT)=0.0676 mm | T=X2/X1=0.484 | VALIDO
+---------------------------------
+BLOCO 2014 | ponto=-1 | fCmd=60.0 | fExc=6.37 Hz | X1=0.1421 mm | X2=0.1225 mm | T=0.862 | fPicoX2=5.86 Hz | RMSa1=1.1462 g | RMSa2=0.5618 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2474 FilaCheia=0
+SWEEP medindo ponto 20: comando 60.00 Hz (PWM=153)
+BLOCO 2015 | ponto=20 | fCmd=60.0 | fExc=51.23 Hz | X1=0.1180 mm | X2=0.0132 mm | T=0.112 | fPicoX2=5.86 Hz | RMSa1=1.1898 g | RMSa2=0.5981 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2475 FilaCheia=0
+BLOCO 2016 | ponto=20 | fCmd=60.0 | fExc=6.33 Hz | X1=0.2173 mm | X2=0.1067 mm | T=0.491 | fPicoX2=6.84 Hz | RMSa1=1.2137 g | RMSa2=0.6501 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2476 FilaCheia=0
+BLOCO 2017 | ponto=20 | fCmd=60.0 | fExc=6.28 Hz | X1=0.1079 mm | X2=0.0514 mm | T=0.476 | fPicoX2=8.79 Hz | RMSa1=1.2811 g | RMSa2=0.6126 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2477 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 20 | ComandoFREQ=60.00 Hz | fExc medida=21.28 Hz | Blocos=3
+X1(mesa)=0.1477 mm | X2(DUT)=0.0571 mm | T=X2/X1=0.386 | VALIDO
+---------------------------------
+BLOCO 2018 | ponto=-1 | fCmd=61.0 | fExc=6.23 Hz | X1=0.1775 mm | X2=0.0921 mm | T=0.519 | fPicoX2=5.86 Hz | RMSa1=1.3497 g | RMSa2=0.5750 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2480 FilaCheia=0
+SWEEP medindo ponto 21: comando 61.00 Hz (PWM=156)
+BLOCO 2019 | ponto=21 | fCmd=61.0 | fExc=7.67 Hz | X1=0.1806 mm | X2=0.1621 mm | T=0.898 | fPicoX2=5.86 Hz | RMSa1=1.3569 g | RMSa2=0.5687 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2481 FilaCheia=0
+BLOCO 2020 | ponto=21 | fCmd=61.0 | fExc=6.17 Hz | X1=0.1808 mm | X2=0.1110 mm | T=0.614 | fPicoX2=5.86 Hz | RMSa1=1.3885 g | RMSa2=0.5554 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2482 FilaCheia=0
+BLOCO 2021 | ponto=21 | fCmd=61.0 | fExc=6.16 Hz | X1=0.2599 mm | X2=0.0782 mm | T=0.301 | fPicoX2=6.84 Hz | RMSa1=1.3859 g | RMSa2=0.5547 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2483 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 21 | ComandoFREQ=61.00 Hz | fExc medida=6.67 Hz | Blocos=3
+X1(mesa)=0.2071 mm | X2(DUT)=0.1171 mm | T=X2/X1=0.565 | VALIDO
+---------------------------------
+BLOCO 2022 | ponto=-1 | fCmd=62.0 | fExc=53.04 Hz | X1=0.1301 mm | X2=0.0135 mm | T=0.104 | fPicoX2=6.84 Hz | RMSa1=1.4333 g | RMSa2=0.5898 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2486 FilaCheia=0
+SWEEP medindo ponto 22: comando 62.00 Hz (PWM=158)
+BLOCO 2023 | ponto=22 | fCmd=62.0 | fExc=53.03 Hz | X1=0.1305 mm | X2=0.0123 mm | T=0.094 | fPicoX2=5.86 Hz | RMSa1=1.4366 g | RMSa2=0.5824 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2487 FilaCheia=0
+BLOCO 2024 | ponto=22 | fCmd=62.0 | fExc=53.16 Hz | X1=0.1290 mm | X2=0.0129 mm | T=0.100 | fPicoX2=5.86 Hz | RMSa1=1.4284 g | RMSa2=0.5825 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2488 FilaCheia=0
+BLOCO 2025 | ponto=22 | fCmd=62.0 | fExc=7.35 Hz | X1=0.1632 mm | X2=0.1175 mm | T=0.720 | fPicoX2=5.86 Hz | RMSa1=1.4427 g | RMSa2=0.5864 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2489 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 22 | ComandoFREQ=62.00 Hz | fExc medida=37.84 Hz | Blocos=3
+X1(mesa)=0.1409 mm | X2(DUT)=0.0476 mm | T=X2/X1=0.337 | VALIDO
+---------------------------------
+BLOCO 2026 | ponto=-1 | fCmd=63.0 | fExc=7.86 Hz | X1=0.1961 mm | X2=0.1501 mm | T=0.765 | fPicoX2=5.86 Hz | RMSa1=1.4950 g | RMSa2=0.5999 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2492 FilaCheia=0
+SWEEP medindo ponto 23: comando 63.00 Hz (PWM=161)
+BLOCO 2027 | ponto=23 | fCmd=63.0 | fExc=6.51 Hz | X1=0.2314 mm | X2=0.0518 mm | T=0.224 | fPicoX2=8.79 Hz | RMSa1=1.5064 g | RMSa2=0.6144 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2493 FilaCheia=0
+BLOCO 2028 | ponto=23 | fCmd=63.0 | fExc=6.20 Hz | X1=0.1394 mm | X2=0.0799 mm | T=0.573 | fPicoX2=7.81 Hz | RMSa1=1.5238 g | RMSa2=0.6356 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2494 FilaCheia=0
+BLOCO 2029 | ponto=23 | fCmd=63.0 | fExc=6.03 Hz | X1=0.1822 mm | X2=0.1073 mm | T=0.589 | fPicoX2=5.86 Hz | RMSa1=1.5356 g | RMSa2=0.6452 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2495 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 23 | ComandoFREQ=63.00 Hz | fExc medida=6.24 Hz | Blocos=3
+X1(mesa)=0.1843 mm | X2(DUT)=0.0797 mm | T=X2/X1=0.432 | VALIDO
+---------------------------------
+BLOCO 2030 | ponto=-1 | fCmd=64.0 | fExc=6.29 Hz | X1=0.2040 mm | X2=0.1414 mm | T=0.693 | fPicoX2=6.84 Hz | RMSa1=1.5791 g | RMSa2=0.6736 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2498 FilaCheia=0
+SWEEP medindo ponto 24: comando 64.00 Hz (PWM=163)
+BLOCO 2031 | ponto=24 | fCmd=64.0 | fExc=6.78 Hz | X1=0.2976 mm | X2=0.1038 mm | T=0.349 | fPicoX2=6.84 Hz | RMSa1=1.5856 g | RMSa2=0.6376 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2499 FilaCheia=0
+BLOCO 2032 | ponto=24 | fCmd=64.0 | fExc=54.60 Hz | X1=0.1427 mm | X2=0.0129 mm | T=0.090 | fPicoX2=7.81 Hz | RMSa1=1.5809 g | RMSa2=0.6233 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2500 FilaCheia=0
+BLOCO 2033 | ponto=24 | fCmd=64.0 | fExc=6.28 Hz | X1=0.2284 mm | X2=0.1210 mm | T=0.530 | fPicoX2=5.86 Hz | RMSa1=1.5611 g | RMSa2=0.6382 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2501 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 24 | ComandoFREQ=64.00 Hz | fExc medida=22.55 Hz | Blocos=3
+X1(mesa)=0.2229 mm | X2(DUT)=0.0792 mm | T=X2/X1=0.355 | VALIDO
+---------------------------------
+BLOCO 2034 | ponto=-1 | fCmd=65.0 | fExc=55.48 Hz | X1=0.1435 mm | X2=0.0083 mm | T=0.058 | fPicoX2=7.81 Hz | RMSa1=1.5766 g | RMSa2=0.7059 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2504 FilaCheia=0
+SWEEP medindo ponto 25: comando 65.00 Hz (PWM=166)
+BLOCO 2035 | ponto=25 | fCmd=65.0 | fExc=55.95 Hz | X1=0.1476 mm | X2=0.0095 mm | T=0.065 | fPicoX2=6.84 Hz | RMSa1=1.6131 g | RMSa2=0.7040 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2505 FilaCheia=0
+BLOCO 2036 | ponto=25 | fCmd=65.0 | fExc=6.14 Hz | X1=0.2036 mm | X2=0.0605 mm | T=0.297 | fPicoX2=5.86 Hz | RMSa1=1.6144 g | RMSa2=0.7130 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2506 FilaCheia=0
+BLOCO 2037 | ponto=25 | fCmd=65.0 | fExc=6.57 Hz | X1=0.2377 mm | X2=0.1429 mm | T=0.601 | fPicoX2=6.84 Hz | RMSa1=1.6137 g | RMSa2=0.7145 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2507 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 25 | ComandoFREQ=65.00 Hz | fExc medida=22.89 Hz | Blocos=3
+X1(mesa)=0.1963 mm | X2(DUT)=0.0710 mm | T=X2/X1=0.362 | VALIDO
+---------------------------------
+BLOCO 2038 | ponto=-1 | fCmd=66.0 | fExc=6.61 Hz | X1=0.2926 mm | X2=0.1605 mm | T=0.549 | fPicoX2=5.86 Hz | RMSa1=1.6491 g | RMSa2=0.7484 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2510 FilaCheia=0
+SWEEP medindo ponto 26: comando 66.00 Hz (PWM=168)
+BLOCO 2039 | ponto=26 | fCmd=66.0 | fExc=56.62 Hz | X1=0.1530 mm | X2=0.0120 mm | T=0.079 | fPicoX2=5.86 Hz | RMSa1=1.6706 g | RMSa2=0.7597 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2511 FilaCheia=0
+BLOCO 2040 | ponto=26 | fCmd=66.0 | fExc=6.62 Hz | X1=0.2318 mm | X2=0.0927 mm | T=0.400 | fPicoX2=6.84 Hz | RMSa1=1.6679 g | RMSa2=0.7524 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2512 FilaCheia=0
+BLOCO 2041 | ponto=26 | fCmd=66.0 | fExc=56.68 Hz | X1=0.1541 mm | X2=0.0116 mm | T=0.075 | fPicoX2=7.81 Hz | RMSa1=1.6922 g | RMSa2=0.7299 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2513 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 26 | ComandoFREQ=66.00 Hz | fExc medida=39.97 Hz | Blocos=3
+X1(mesa)=0.1796 mm | X2(DUT)=0.0388 mm | T=X2/X1=0.216 | VALIDO
+---------------------------------
+BLOCO 2042 | ponto=-1 | fCmd=67.0 | fExc=6.53 Hz | X1=0.3057 mm | X2=0.1343 mm | T=0.439 | fPicoX2=5.86 Hz | RMSa1=1.7050 g | RMSa2=0.7776 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2516 FilaCheia=0
+SWEEP medindo ponto 27: comando 67.00 Hz (PWM=171)
+BLOCO 2043 | ponto=27 | fCmd=67.0 | fExc=57.44 Hz | X1=0.1580 mm | X2=0.0069 mm | T=0.044 | fPicoX2=5.86 Hz | RMSa1=1.7134 g | RMSa2=0.7955 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2517 FilaCheia=0
+BLOCO 2044 | ponto=27 | fCmd=67.0 | fExc=57.63 Hz | X1=0.1573 mm | X2=0.0059 mm | T=0.038 | fPicoX2=7.81 Hz | RMSa1=1.7769 g | RMSa2=0.8887 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2518 FilaCheia=0
+BLOCO 2045 | ponto=27 | fCmd=67.0 | fExc=8.29 Hz | X1=0.2237 mm | X2=0.1762 mm | T=0.787 | fPicoX2=5.86 Hz | RMSa1=1.7747 g | RMSa2=0.9163 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2519 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 27 | ComandoFREQ=67.00 Hz | fExc medida=41.12 Hz | Blocos=3
+X1(mesa)=0.1797 mm | X2(DUT)=0.0630 mm | T=X2/X1=0.351 | VALIDO
+---------------------------------
+BLOCO 2046 | ponto=-1 | fCmd=68.0 | fExc=58.15 Hz | X1=0.1635 mm | X2=0.0057 mm | T=0.035 | fPicoX2=5.86 Hz | RMSa1=1.8105 g | RMSa2=0.9373 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2522 FilaCheia=0
+SWEEP medindo ponto 28: comando 68.00 Hz (PWM=173)
+BLOCO 2047 | ponto=28 | fCmd=68.0 | fExc=9.18 Hz | X1=0.2169 mm | X2=0.1986 mm | T=0.915 | fPicoX2=5.86 Hz | RMSa1=1.8528 g | RMSa2=0.9928 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2523 FilaCheia=0
+BLOCO 2048 | ponto=28 | fCmd=68.0 | fExc=5.94 Hz | X1=0.2258 mm | X2=0.2044 mm | T=0.905 | fPicoX2=6.84 Hz | RMSa1=1.8379 g | RMSa2=1.0025 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2524 FilaCheia=0
+BLOCO 2049 | ponto=28 | fCmd=68.0 | fExc=6.15 Hz | X1=0.2720 mm | X2=0.2017 mm | T=0.741 | fPicoX2=5.86 Hz | RMSa1=1.8379 g | RMSa2=0.9937 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2525 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 28 | ComandoFREQ=68.00 Hz | fExc medida=7.09 Hz | Blocos=3
+X1(mesa)=0.2383 mm | X2(DUT)=0.2015 mm | T=X2/X1=0.846 | VALIDO
+---------------------------------
+BLOCO 2050 | ponto=-1 | fCmd=69.0 | fExc=6.42 Hz | X1=0.3358 mm | X2=0.1225 mm | T=0.365 | fPicoX2=6.84 Hz | RMSa1=1.8919 g | RMSa2=1.0463 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2528 FilaCheia=0
+SWEEP medindo ponto 29: comando 69.00 Hz (PWM=176)
+BLOCO 2051 | ponto=29 | fCmd=69.0 | fExc=6.65 Hz | X1=0.1941 mm | X2=0.3929 mm | T=2.024 | fPicoX2=5.86 Hz | RMSa1=1.8744 g | RMSa2=1.0268 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2529 FilaCheia=0
+BLOCO 2052 | ponto=29 | fCmd=69.0 | fExc=7.16 Hz | X1=0.2615 mm | X2=0.2158 mm | T=0.825 | fPicoX2=6.84 Hz | RMSa1=1.8676 g | RMSa2=1.0261 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2530 FilaCheia=0
+BLOCO 2053 | ponto=29 | fCmd=69.0 | fExc=5.94 Hz | X1=0.2596 mm | X2=0.2437 mm | T=0.939 | fPicoX2=6.84 Hz | RMSa1=1.8693 g | RMSa2=1.0395 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2531 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 29 | ComandoFREQ=69.00 Hz | fExc medida=6.58 Hz | Blocos=3
+X1(mesa)=0.2384 mm | X2(DUT)=0.2841 mm | T=X2/X1=1.192 | VALIDO
+---------------------------------
+BLOCO 2054 | ponto=-1 | fCmd=70.0 | fExc=6.73 Hz | X1=0.2240 mm | X2=0.2728 mm | T=1.218 | fPicoX2=5.86 Hz | RMSa1=1.9807 g | RMSa2=1.1443 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2534 FilaCheia=0
+SWEEP medindo ponto 30: comando 70.00 Hz (PWM=179)
+BLOCO 2055 | ponto=30 | fCmd=70.0 | fExc=6.31 Hz | X1=0.2121 mm | X2=0.1388 mm | T=0.655 | fPicoX2=5.86 Hz | RMSa1=1.9056 g | RMSa2=1.0130 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2535 FilaCheia=0
+BLOCO 2056 | ponto=30 | fCmd=70.0 | fExc=6.13 Hz | X1=0.2045 mm | X2=0.0946 mm | T=0.462 | fPicoX2=5.86 Hz | RMSa1=1.8764 g | RMSa2=1.0037 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2536 FilaCheia=0
+BLOCO 2057 | ponto=30 | fCmd=70.0 | fExc=6.49 Hz | X1=0.2207 mm | X2=0.4002 mm | T=1.813 | fPicoX2=5.86 Hz | RMSa1=1.9937 g | RMSa2=1.1375 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2537 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 30 | ComandoFREQ=70.00 Hz | fExc medida=6.31 Hz | Blocos=3
+X1(mesa)=0.2124 mm | X2(DUT)=0.2112 mm | T=X2/X1=0.994 | VALIDO
+---------------------------------
+BLOCO 2058 | ponto=-1 | fCmd=71.0 | fExc=7.36 Hz | X1=0.3974 mm | X2=0.1714 mm | T=0.431 | fPicoX2=5.86 Hz | RMSa1=2.0660 g | RMSa2=1.2266 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2540 FilaCheia=0
+SWEEP medindo ponto 31: comando 71.00 Hz (PWM=181)
+BLOCO 2059 | ponto=31 | fCmd=71.0 | fExc=60.75 Hz | X1=0.1822 mm | X2=0.0190 mm | T=0.104 | fPicoX2=5.86 Hz | RMSa1=2.0967 g | RMSa2=1.2557 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2541 FilaCheia=0
+BLOCO 2060 | ponto=31 | fCmd=71.0 | fExc=6.24 Hz | X1=0.2895 mm | X2=0.2718 mm | T=0.939 | fPicoX2=7.81 Hz | RMSa1=2.1373 g | RMSa2=1.2426 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2542 FilaCheia=0
+BLOCO 2061 | ponto=31 | fCmd=71.0 | fExc=6.61 Hz | X1=0.2124 mm | X2=0.1419 mm | T=0.668 | fPicoX2=8.79 Hz | RMSa1=2.1114 g | RMSa2=1.2267 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2543 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 31 | ComandoFREQ=71.00 Hz | fExc medida=24.53 Hz | Blocos=3
+X1(mesa)=0.2280 mm | X2(DUT)=0.1442 mm | T=X2/X1=0.632 | VALIDO
+---------------------------------
+BLOCO 2062 | ponto=-1 | fCmd=72.0 | fExc=7.31 Hz | X1=0.4334 mm | X2=0.2081 mm | T=0.480 | fPicoX2=5.86 Hz | RMSa1=2.1613 g | RMSa2=1.3355 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2546 FilaCheia=0
+SWEEP medindo ponto 32: comando 72.00 Hz (PWM=184)
+BLOCO 2063 | ponto=32 | fCmd=72.0 | fExc=61.57 Hz | X1=0.1862 mm | X2=0.0244 mm | T=0.131 | fPicoX2=5.86 Hz | RMSa1=2.2393 g | RMSa2=1.3430 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2547 FilaCheia=0
+BLOCO 2064 | ponto=32 | fCmd=72.0 | fExc=6.50 Hz | X1=0.7477 mm | X2=0.2104 mm | T=0.281 | fPicoX2=6.84 Hz | RMSa1=2.2143 g | RMSa2=1.3645 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2548 FilaCheia=0
+BLOCO 2065 | ponto=32 | fCmd=72.0 | fExc=6.62 Hz | X1=0.3584 mm | X2=0.1744 mm | T=0.487 | fPicoX2=6.84 Hz | RMSa1=2.2119 g | RMSa2=1.3547 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2549 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 32 | ComandoFREQ=72.00 Hz | fExc medida=24.90 Hz | Blocos=3
+X1(mesa)=0.4308 mm | X2(DUT)=0.1364 mm | T=X2/X1=0.317 | VALIDO
+---------------------------------
+BLOCO 2066 | ponto=-1 | fCmd=73.0 | fExc=8.74 Hz | X1=0.2755 mm | X2=0.3013 mm | T=1.094 | fPicoX2=6.84 Hz | RMSa1=2.1846 g | RMSa2=1.3716 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2552 FilaCheia=0
+SWEEP medindo ponto 33: comando 73.00 Hz (PWM=186)
+BLOCO 2067 | ponto=33 | fCmd=73.0 | fExc=6.07 Hz | X1=0.2426 mm | X2=0.2172 mm | T=0.895 | fPicoX2=6.84 Hz | RMSa1=2.1980 g | RMSa2=1.3637 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2553 FilaCheia=0
+BLOCO 2068 | ponto=33 | fCmd=73.0 | fExc=6.85 Hz | X1=0.3843 mm | X2=0.1440 mm | T=0.375 | fPicoX2=7.81 Hz | RMSa1=2.1916 g | RMSa2=1.3687 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2554 FilaCheia=0
+BLOCO 2069 | ponto=33 | fCmd=73.0 | fExc=6.24 Hz | X1=0.1799 mm | X2=0.3011 mm | T=1.674 | fPicoX2=5.86 Hz | RMSa1=2.2278 g | RMSa2=1.4033 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2555 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 33 | ComandoFREQ=73.00 Hz | fExc medida=6.38 Hz | Blocos=3
+X1(mesa)=0.2689 mm | X2(DUT)=0.2207 mm | T=X2/X1=0.821 | VALIDO
+---------------------------------
+BLOCO 2070 | ponto=-1 | fCmd=74.0 | fExc=6.60 Hz | X1=0.3343 mm | X2=0.0860 mm | T=0.257 | fPicoX2=9.77 Hz | RMSa1=2.3588 g | RMSa2=1.4544 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2558 FilaCheia=0
+SWEEP medindo ponto 34: comando 74.00 Hz (PWM=189)
+BLOCO 2071 | ponto=34 | fCmd=74.0 | fExc=6.27 Hz | X1=0.2298 mm | X2=0.2421 mm | T=1.054 | fPicoX2=7.81 Hz | RMSa1=2.3673 g | RMSa2=1.4008 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2559 FilaCheia=0
+BLOCO 2072 | ponto=34 | fCmd=74.0 | fExc=6.25 Hz | X1=0.3506 mm | X2=0.1739 mm | T=0.496 | fPicoX2=5.86 Hz | RMSa1=2.3566 g | RMSa2=1.4110 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2560 FilaCheia=0
+BLOCO 2073 | ponto=34 | fCmd=74.0 | fExc=62.34 Hz | X1=0.1949 mm | X2=0.0247 mm | T=0.127 | fPicoX2=5.86 Hz | RMSa1=2.2711 g | RMSa2=1.4128 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2561 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 34 | ComandoFREQ=74.00 Hz | fExc medida=24.95 Hz | Blocos=3
+X1(mesa)=0.2585 mm | X2(DUT)=0.1469 mm | T=X2/X1=0.568 | VALIDO
+---------------------------------
+BLOCO 2074 | ponto=-1 | fCmd=75.0 | fExc=62.83 Hz | X1=0.1999 mm | X2=0.0313 mm | T=0.157 | fPicoX2=5.86 Hz | RMSa1=2.3563 g | RMSa2=1.4599 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2564 FilaCheia=0
+SWEEP medindo ponto 35: comando 75.00 Hz (PWM=191)
+BLOCO 2075 | ponto=35 | fCmd=75.0 | fExc=6.05 Hz | X1=0.3498 mm | X2=0.3023 mm | T=0.864 | fPicoX2=5.86 Hz | RMSa1=2.3935 g | RMSa2=1.4664 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2565 FilaCheia=0
+BLOCO 2076 | ponto=35 | fCmd=75.0 | fExc=62.76 Hz | X1=0.1991 mm | X2=0.0355 mm | T=0.178 | fPicoX2=5.86 Hz | RMSa1=2.2847 g | RMSa2=1.5198 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2566 FilaCheia=0
+BLOCO 2077 | ponto=35 | fCmd=75.0 | fExc=62.77 Hz | X1=0.1995 mm | X2=0.0281 mm | T=0.141 | fPicoX2=5.86 Hz | RMSa1=2.2660 g | RMSa2=1.4699 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2567 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 35 | ComandoFREQ=75.00 Hz | fExc medida=43.86 Hz | Blocos=3
+X1(mesa)=0.2495 mm | X2(DUT)=0.1220 mm | T=X2/X1=0.489 | VALIDO
+---------------------------------
+BLOCO 2078 | ponto=-1 | fCmd=76.0 | fExc=6.08 Hz | X1=0.4237 mm | X2=0.1895 mm | T=0.447 | fPicoX2=5.86 Hz | RMSa1=2.3683 g | RMSa2=1.5205 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2570 FilaCheia=0
+SWEEP medindo ponto 36: comando 76.00 Hz (PWM=194)
+BLOCO 2079 | ponto=36 | fCmd=76.0 | fExc=6.19 Hz | X1=0.2714 mm | X2=0.2269 mm | T=0.836 | fPicoX2=7.81 Hz | RMSa1=2.4861 g | RMSa2=1.6085 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2571 FilaCheia=0
+BLOCO 2080 | ponto=36 | fCmd=76.0 | fExc=6.19 Hz | X1=0.5193 mm | X2=0.1941 mm | T=0.374 | fPicoX2=5.86 Hz | RMSa1=2.4613 g | RMSa2=1.6101 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2572 FilaCheia=0
+BLOCO 2081 | ponto=36 | fCmd=76.0 | fExc=6.34 Hz | X1=0.4155 mm | X2=0.1596 mm | T=0.384 | fPicoX2=8.79 Hz | RMSa1=2.4781 g | RMSa2=1.6009 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2573 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 36 | ComandoFREQ=76.00 Hz | fExc medida=6.24 Hz | Blocos=3
+X1(mesa)=0.4021 mm | X2(DUT)=0.1935 mm | T=X2/X1=0.481 | VALIDO
+---------------------------------
+BLOCO 2082 | ponto=-1 | fCmd=77.0 | fExc=64.06 Hz | X1=0.2265 mm | X2=0.0361 mm | T=0.160 | fPicoX2=5.86 Hz | RMSa1=2.5939 g | RMSa2=1.6816 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2576 FilaCheia=0
+SWEEP medindo ponto 37: comando 77.00 Hz (PWM=196)
+BLOCO 2083 | ponto=37 | fCmd=77.0 | fExc=6.52 Hz | X1=0.4414 mm | X2=0.3467 mm | T=0.785 | fPicoX2=7.81 Hz | RMSa1=2.5988 g | RMSa2=1.6765 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2577 FilaCheia=0
+BLOCO 2084 | ponto=37 | fCmd=77.0 | fExc=7.62 Hz | X1=0.3226 mm | X2=0.2547 mm | T=0.789 | fPicoX2=9.77 Hz | RMSa1=2.6481 g | RMSa2=1.7306 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2578 FilaCheia=0
+BLOCO 2085 | ponto=37 | fCmd=77.0 | fExc=7.95 Hz | X1=0.3242 mm | X2=0.2128 mm | T=0.656 | fPicoX2=9.77 Hz | RMSa1=2.5838 g | RMSa2=1.7602 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2579 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 37 | ComandoFREQ=77.00 Hz | fExc medida=7.36 Hz | Blocos=3
+X1(mesa)=0.3627 mm | X2(DUT)=0.2714 mm | T=X2/X1=0.748 | VALIDO
+---------------------------------
+BLOCO 2086 | ponto=-1 | fCmd=78.0 | fExc=64.57 Hz | X1=0.2360 mm | X2=0.0412 mm | T=0.175 | fPicoX2=9.77 Hz | RMSa1=2.7138 g | RMSa2=1.8513 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2582 FilaCheia=0
+SWEEP medindo ponto 38: comando 78.00 Hz (PWM=199)
+BLOCO 2087 | ponto=38 | fCmd=78.0 | fExc=6.24 Hz | X1=0.4478 mm | X2=0.3756 mm | T=0.839 | fPicoX2=5.86 Hz | RMSa1=2.6165 g | RMSa2=1.8444 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2583 FilaCheia=0
+BLOCO 2088 | ponto=38 | fCmd=78.0 | fExc=6.26 Hz | X1=0.3004 mm | X2=0.3672 mm | T=1.222 | fPicoX2=6.84 Hz | RMSa1=2.6126 g | RMSa2=1.8794 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2584 FilaCheia=0
+BLOCO 2089 | ponto=38 | fCmd=78.0 | fExc=6.25 Hz | X1=0.3020 mm | X2=0.3058 mm | T=1.013 | fPicoX2=5.86 Hz | RMSa1=2.6234 g | RMSa2=1.8667 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2585 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 38 | ComandoFREQ=78.00 Hz | fExc medida=6.25 Hz | Blocos=3
+X1(mesa)=0.3501 mm | X2(DUT)=0.3495 mm | T=X2/X1=0.998 | VALIDO
+---------------------------------
+BLOCO 2090 | ponto=-1 | fCmd=79.0 | fExc=6.90 Hz | X1=0.2452 mm | X2=0.3845 mm | T=1.568 | fPicoX2=6.84 Hz | RMSa1=2.6322 g | RMSa2=1.8698 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2588 FilaCheia=0
+SWEEP medindo ponto 39: comando 79.00 Hz (PWM=201)
+BLOCO 2091 | ponto=39 | fCmd=79.0 | fExc=6.05 Hz | X1=0.2881 mm | X2=0.2751 mm | T=0.955 | fPicoX2=5.86 Hz | RMSa1=2.6687 g | RMSa2=1.9238 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2589 FilaCheia=0
+BLOCO 2092 | ponto=39 | fCmd=79.0 | fExc=6.46 Hz | X1=0.2838 mm | X2=0.5603 mm | T=1.974 | fPicoX2=5.86 Hz | RMSa1=2.7105 g | RMSa2=1.9491 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2590 FilaCheia=0
+BLOCO 2093 | ponto=39 | fCmd=79.0 | fExc=6.69 Hz | X1=0.4199 mm | X2=0.3572 mm | T=0.851 | fPicoX2=5.86 Hz | RMSa1=2.7050 g | RMSa2=1.9349 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2591 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 39 | ComandoFREQ=79.00 Hz | fExc medida=6.40 Hz | Blocos=3
+X1(mesa)=0.3306 mm | X2(DUT)=0.3976 mm | T=X2/X1=1.202 | VALIDO
+---------------------------------
+BLOCO 2094 | ponto=-1 | fCmd=80.0 | fExc=6.23 Hz | X1=0.2000 mm | X2=0.2363 mm | T=1.182 | fPicoX2=5.86 Hz | RMSa1=2.7973 g | RMSa2=1.9730 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2594 FilaCheia=0
+SWEEP medindo ponto 40: comando 80.00 Hz (PWM=204)
+BLOCO 2095 | ponto=40 | fCmd=80.0 | fExc=6.99 Hz | X1=0.3815 mm | X2=0.3913 mm | T=1.026 | fPicoX2=5.86 Hz | RMSa1=2.8228 g | RMSa2=1.9588 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2595 FilaCheia=0
+BLOCO 2096 | ponto=40 | fCmd=80.0 | fExc=7.09 Hz | X1=0.3456 mm | X2=0.3028 mm | T=0.876 | fPicoX2=5.86 Hz | RMSa1=2.7935 g | RMSa2=1.9816 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2596 FilaCheia=0
+BLOCO 2097 | ponto=40 | fCmd=80.0 | fExc=65.94 Hz | X1=0.2077 mm | X2=0.0797 mm | T=0.384 | fPicoX2=6.84 Hz | RMSa1=2.7903 g | RMSa2=2.0277 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2597 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 40 | ComandoFREQ=80.00 Hz | fExc medida=26.67 Hz | Blocos=3
+X1(mesa)=0.3116 mm | X2(DUT)=0.2579 mm | T=X2/X1=0.828 | VALIDO
+---------------------------------
+BLOCO 2098 | ponto=-1 | fCmd=81.0 | fExc=6.30 Hz | X1=0.3904 mm | X2=0.4893 mm | T=1.253 | fPicoX2=5.86 Hz | RMSa1=2.9059 g | RMSa2=2.1270 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2600 FilaCheia=0
+SWEEP medindo ponto 41: comando 81.00 Hz (PWM=207)
+BLOCO 2099 | ponto=41 | fCmd=81.0 | fExc=66.40 Hz | X1=0.2209 mm | X2=0.0866 mm | T=0.392 | fPicoX2=5.86 Hz | RMSa1=2.9708 g | RMSa2=2.1541 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2601 FilaCheia=0
+BLOCO 2100 | ponto=41 | fCmd=81.0 | fExc=6.12 Hz | X1=0.4379 mm | X2=0.3166 mm | T=0.723 | fPicoX2=7.81 Hz | RMSa1=2.9735 g | RMSa2=2.1447 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2602 FilaCheia=0
+BLOCO 2101 | ponto=41 | fCmd=81.0 | fExc=6.04 Hz | X1=0.7277 mm | X2=0.4221 mm | T=0.580 | fPicoX2=5.86 Hz | RMSa1=3.0115 g | RMSa2=2.1910 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2603 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 41 | ComandoFREQ=81.00 Hz | fExc medida=26.19 Hz | Blocos=3
+X1(mesa)=0.4622 mm | X2(DUT)=0.2751 mm | T=X2/X1=0.595 | VALIDO
+---------------------------------
+BLOCO 2102 | ponto=-1 | fCmd=82.0 | fExc=6.18 Hz | X1=0.4954 mm | X2=0.2512 mm | T=0.507 | fPicoX2=6.84 Hz | RMSa1=3.0294 g | RMSa2=2.2708 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2606 FilaCheia=0
+SWEEP medindo ponto 42: comando 82.00 Hz (PWM=209)
+BLOCO 2103 | ponto=42 | fCmd=82.0 | fExc=6.13 Hz | X1=0.5531 mm | X2=0.2189 mm | T=0.396 | fPicoX2=5.86 Hz | RMSa1=2.9960 g | RMSa2=2.2109 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2607 FilaCheia=0
+BLOCO 2104 | ponto=42 | fCmd=82.0 | fExc=6.57 Hz | X1=0.6532 mm | X2=0.1560 mm | T=0.239 | fPicoX2=6.84 Hz | RMSa1=3.0439 g | RMSa2=2.2035 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2608 FilaCheia=0
+BLOCO 2105 | ponto=42 | fCmd=82.0 | fExc=6.75 Hz | X1=0.2910 mm | X2=0.4516 mm | T=1.552 | fPicoX2=5.86 Hz | RMSa1=3.0001 g | RMSa2=2.1564 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2609 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 42 | ComandoFREQ=82.00 Hz | fExc medida=6.48 Hz | Blocos=3
+X1(mesa)=0.4991 mm | X2(DUT)=0.2755 mm | T=X2/X1=0.552 | VALIDO
+---------------------------------
+BLOCO 2106 | ponto=-1 | fCmd=83.0 | fExc=6.15 Hz | X1=0.3206 mm | X2=0.5069 mm | T=1.581 | fPicoX2=6.84 Hz | RMSa1=3.1292 g | RMSa2=2.1872 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2612 FilaCheia=0
+SWEEP medindo ponto 43: comando 83.00 Hz (PWM=212)
+BLOCO 2107 | ponto=43 | fCmd=83.0 | fExc=7.18 Hz | X1=0.3528 mm | X2=0.3374 mm | T=0.956 | fPicoX2=7.81 Hz | RMSa1=3.0802 g | RMSa2=2.2086 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2613 FilaCheia=0
+BLOCO 2108 | ponto=43 | fCmd=83.0 | fExc=5.97 Hz | X1=0.3789 mm | X2=0.5138 mm | T=1.356 | fPicoX2=6.84 Hz | RMSa1=3.1004 g | RMSa2=2.2201 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2614 FilaCheia=0
+BLOCO 2109 | ponto=43 | fCmd=83.0 | fExc=7.69 Hz | X1=0.5307 mm | X2=0.4614 mm | T=0.869 | fPicoX2=6.84 Hz | RMSa1=3.1136 g | RMSa2=2.1918 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2615 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 43 | ComandoFREQ=83.00 Hz | fExc medida=6.95 Hz | Blocos=3
+X1(mesa)=0.4208 mm | X2(DUT)=0.4375 mm | T=X2/X1=1.040 | VALIDO
+---------------------------------
+BLOCO 2110 | ponto=-1 | fCmd=84.0 | fExc=8.09 Hz | X1=0.4344 mm | X2=0.4219 mm | T=0.971 | fPicoX2=8.79 Hz | RMSa1=3.1811 g | RMSa2=2.2451 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2618 FilaCheia=0
+SWEEP medindo ponto 44: comando 84.00 Hz (PWM=214)
+BLOCO 2111 | ponto=44 | fCmd=84.0 | fExc=6.31 Hz | X1=0.7288 mm | X2=0.1780 mm | T=0.244 | fPicoX2=8.79 Hz | RMSa1=3.2325 g | RMSa2=2.2977 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2619 FilaCheia=0
+BLOCO 2112 | ponto=44 | fCmd=84.0 | fExc=6.42 Hz | X1=0.5663 mm | X2=0.6689 mm | T=1.181 | fPicoX2=6.84 Hz | RMSa1=3.2512 g | RMSa2=2.3421 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2620 FilaCheia=0
+BLOCO 2113 | ponto=44 | fCmd=84.0 | fExc=7.24 Hz | X1=0.3235 mm | X2=0.3980 mm | T=1.230 | fPicoX2=7.81 Hz | RMSa1=3.2891 g | RMSa2=2.4207 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2621 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 44 | ComandoFREQ=84.00 Hz | fExc medida=6.66 Hz | Blocos=3
+X1(mesa)=0.5395 mm | X2(DUT)=0.4150 mm | T=X2/X1=0.769 | VALIDO
+---------------------------------
+BLOCO 2114 | ponto=-1 | fCmd=85.0 | fExc=7.92 Hz | X1=0.2749 mm | X2=0.4991 mm | T=1.815 | fPicoX2=9.77 Hz | RMSa1=3.4236 g | RMSa2=2.4742 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2624 FilaCheia=0
+SWEEP medindo ponto 45: comando 85.00 Hz (PWM=217)
+BLOCO 2115 | ponto=45 | fCmd=85.0 | fExc=6.47 Hz | X1=0.9807 mm | X2=0.6328 mm | T=0.645 | fPicoX2=6.84 Hz | RMSa1=3.4516 g | RMSa2=2.5283 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2625 FilaCheia=0
+BLOCO 2116 | ponto=45 | fCmd=85.0 | fExc=6.90 Hz | X1=0.9076 mm | X2=0.5247 mm | T=0.578 | fPicoX2=5.86 Hz | RMSa1=3.4878 g | RMSa2=2.5436 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2626 FilaCheia=0
+BLOCO 2117 | ponto=45 | fCmd=85.0 | fExc=68.11 Hz | X1=0.2459 mm | X2=0.0833 mm | T=0.339 | fPicoX2=5.86 Hz | RMSa1=3.5009 g | RMSa2=2.5186 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2627 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 45 | ComandoFREQ=85.00 Hz | fExc medida=27.16 Hz | Blocos=3
+X1(mesa)=0.7114 mm | X2(DUT)=0.4136 mm | T=X2/X1=0.581 | VALIDO
+---------------------------------
+BLOCO 2118 | ponto=-1 | fCmd=86.0 | fExc=7.41 Hz | X1=0.4021 mm | X2=0.7299 mm | T=1.815 | fPicoX2=5.86 Hz | RMSa1=3.7459 g | RMSa2=2.6999 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2630 FilaCheia=0
+SWEEP medindo ponto 46: comando 86.00 Hz (PWM=219)
+BLOCO 2119 | ponto=46 | fCmd=86.0 | fExc=6.70 Hz | X1=0.4117 mm | X2=0.2456 mm | T=0.597 | fPicoX2=5.86 Hz | RMSa1=3.6267 g | RMSa2=2.5914 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2631 FilaCheia=0
+BLOCO 2120 | ponto=46 | fCmd=86.0 | fExc=7.56 Hz | X1=0.4582 mm | X2=0.5150 mm | T=1.124 | fPicoX2=6.84 Hz | RMSa1=3.6763 g | RMSa2=2.5958 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2632 FilaCheia=0
+BLOCO 2121 | ponto=46 | fCmd=86.0 | fExc=6.24 Hz | X1=0.3064 mm | X2=0.3596 mm | T=1.173 | fPicoX2=7.81 Hz | RMSa1=3.6821 g | RMSa2=2.6199 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2633 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 46 | ComandoFREQ=86.00 Hz | fExc medida=6.84 Hz | Blocos=3
+X1(mesa)=0.3921 mm | X2(DUT)=0.3734 mm | T=X2/X1=0.952 | VALIDO
+---------------------------------
+BLOCO 2122 | ponto=-1 | fCmd=87.0 | fExc=6.68 Hz | X1=0.5142 mm | X2=0.4996 mm | T=0.971 | fPicoX2=5.86 Hz | RMSa1=3.9660 g | RMSa2=2.7539 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2636 FilaCheia=0
+SWEEP medindo ponto 47: comando 87.00 Hz (PWM=222)
+BLOCO 2123 | ponto=47 | fCmd=87.0 | fExc=8.70 Hz | X1=0.4001 mm | X2=0.4229 mm | T=1.057 | fPicoX2=6.84 Hz | RMSa1=3.9697 g | RMSa2=2.7438 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2637 FilaCheia=0
+BLOCO 2124 | ponto=47 | fCmd=87.0 | fExc=69.52 Hz | X1=0.2731 mm | X2=0.1088 mm | T=0.398 | fPicoX2=6.84 Hz | RMSa1=3.9132 g | RMSa2=2.7192 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2638 FilaCheia=0
+BLOCO 2125 | ponto=47 | fCmd=87.0 | fExc=6.44 Hz | X1=0.3355 mm | X2=0.1790 mm | T=0.534 | fPicoX2=9.77 Hz | RMSa1=3.9131 g | RMSa2=2.7062 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2639 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 47 | ComandoFREQ=87.00 Hz | fExc medida=28.22 Hz | Blocos=3
+X1(mesa)=0.3362 mm | X2(DUT)=0.2369 mm | T=X2/X1=0.705 | VALIDO
+---------------------------------
+BLOCO 2126 | ponto=-1 | fCmd=88.0 | fExc=6.93 Hz | X1=0.9036 mm | X2=0.4095 mm | T=0.453 | fPicoX2=5.86 Hz | RMSa1=4.1649 g | RMSa2=2.8060 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2642 FilaCheia=0
+SWEEP medindo ponto 48: comando 88.00 Hz (PWM=224)
+BLOCO 2127 | ponto=48 | fCmd=88.0 | fExc=70.40 Hz | X1=0.2899 mm | X2=0.1015 mm | T=0.350 | fPicoX2=7.81 Hz | RMSa1=4.2025 g | RMSa2=2.8300 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2643 FilaCheia=0
+BLOCO 2128 | ponto=48 | fCmd=88.0 | fExc=6.37 Hz | X1=0.9052 mm | X2=0.7055 mm | T=0.779 | fPicoX2=5.86 Hz | RMSa1=4.4191 g | RMSa2=2.8845 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2644 FilaCheia=0
+BLOCO 2129 | ponto=48 | fCmd=88.0 | fExc=7.15 Hz | X1=0.9164 mm | X2=0.7721 mm | T=0.843 | fPicoX2=6.84 Hz | RMSa1=4.2850 g | RMSa2=2.8498 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2645 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 48 | ComandoFREQ=88.00 Hz | fExc medida=27.97 Hz | Blocos=3
+X1(mesa)=0.7038 mm | X2(DUT)=0.5264 mm | T=X2/X1=0.748 | VALIDO
+---------------------------------
+BLOCO 2130 | ponto=-1 | fCmd=89.0 | fExc=72.19 Hz | X1=0.3375 mm | X2=0.1190 mm | T=0.352 | fPicoX2=5.86 Hz | RMSa1=4.6643 g | RMSa2=2.9274 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2648 FilaCheia=0
+SWEEP medindo ponto 49: comando 89.00 Hz (PWM=227)
+BLOCO 2131 | ponto=49 | fCmd=89.0 | fExc=6.56 Hz | X1=0.5141 mm | X2=0.2499 mm | T=0.486 | fPicoX2=5.86 Hz | RMSa1=4.5112 g | RMSa2=2.8406 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2649 FilaCheia=0
+BLOCO 2132 | ponto=49 | fCmd=89.0 | fExc=8.74 Hz | X1=0.4304 mm | X2=0.5024 mm | T=1.167 | fPicoX2=6.84 Hz | RMSa1=4.5442 g | RMSa2=2.8451 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2650 FilaCheia=0
+BLOCO 2133 | ponto=49 | fCmd=89.0 | fExc=6.51 Hz | X1=0.5482 mm | X2=0.2401 mm | T=0.438 | fPicoX2=8.79 Hz | RMSa1=4.4670 g | RMSa2=2.8311 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2651 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 49 | ComandoFREQ=89.00 Hz | fExc medida=7.27 Hz | Blocos=3
+X1(mesa)=0.4976 mm | X2(DUT)=0.3308 mm | T=X2/X1=0.665 | VALIDO
+---------------------------------
+BLOCO 2134 | ponto=-1 | fCmd=90.0 | fExc=7.00 Hz | X1=0.5909 mm | X2=0.6624 mm | T=1.121 | fPicoX2=5.86 Hz | RMSa1=5.0469 g | RMSa2=2.9184 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2654 FilaCheia=0
+SWEEP medindo ponto 50: comando 90.00 Hz (PWM=230)
+BLOCO 2135 | ponto=50 | fCmd=90.0 | fExc=73.74 Hz | X1=0.3754 mm | X2=0.0997 mm | T=0.266 | fPicoX2=6.84 Hz | RMSa1=5.2881 g | RMSa2=3.2850 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2655 FilaCheia=0
+BLOCO 2136 | ponto=50 | fCmd=90.0 | fExc=6.71 Hz | X1=0.8808 mm | X2=0.4723 mm | T=0.536 | fPicoX2=6.84 Hz | RMSa1=5.2764 g | RMSa2=3.2396 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2656 FilaCheia=0
+BLOCO 2137 | ponto=50 | fCmd=90.0 | fExc=6.58 Hz | X1=0.7677 mm | X2=0.5975 mm | T=0.778 | fPicoX2=8.79 Hz | RMSa1=5.2031 g | RMSa2=3.1796 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2657 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 50 | ComandoFREQ=90.00 Hz | fExc medida=29.01 Hz | Blocos=3
+X1(mesa)=0.6746 mm | X2(DUT)=0.3898 mm | T=X2/X1=0.578 | VALIDO
+---------------------------------
+BLOCO 2138 | ponto=-1 | fCmd=91.0 | fExc=6.18 Hz | X1=0.8557 mm | X2=0.5509 mm | T=0.644 | fPicoX2=5.86 Hz | RMSa1=5.5411 g | RMSa2=3.0227 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2660 FilaCheia=0
+SWEEP medindo ponto 51: comando 91.00 Hz (PWM=232)
+BLOCO 2139 | ponto=51 | fCmd=91.0 | fExc=7.11 Hz | X1=0.6301 mm | X2=0.8142 mm | T=1.292 | fPicoX2=5.86 Hz | RMSa1=5.4588 g | RMSa2=2.9979 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2661 FilaCheia=0
+BLOCO 2140 | ponto=51 | fCmd=91.0 | fExc=6.35 Hz | X1=0.6320 mm | X2=0.4081 mm | T=0.646 | fPicoX2=5.86 Hz | RMSa1=5.3947 g | RMSa2=3.0354 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2662 FilaCheia=0
+BLOCO 2141 | ponto=51 | fCmd=91.0 | fExc=8.02 Hz | X1=0.7786 mm | X2=0.4644 mm | T=0.596 | fPicoX2=5.86 Hz | RMSa1=5.4252 g | RMSa2=3.0609 g | Sat=0/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2663 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 51 | ComandoFREQ=91.00 Hz | fExc medida=7.16 Hz | Blocos=3
+X1(mesa)=0.6802 mm | X2(DUT)=0.5622 mm | T=X2/X1=0.826 | VALIDO
+---------------------------------
+BLOCO 2142 | ponto=-1 | fCmd=92.0 | fExc=6.54 Hz | X1=0.5625 mm | X2=0.6575 mm | T=1.169 | fPicoX2=5.86 Hz | RMSa1=5.9780 g | RMSa2=3.2966 g | Sat=18/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2666 FilaCheia=0
+SWEEP medindo ponto 52: comando 92.00 Hz (PWM=235)
+BLOCO 2143 | ponto=52 | fCmd=92.0 | fExc=6.15 Hz | X1=1.0755 mm | X2=0.5010 mm | T=0.466 | fPicoX2=5.86 Hz | RMSa1=5.9931 g | RMSa2=3.2947 g | Sat=20/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2667 FilaCheia=0
+BLOCO 2144 | ponto=52 | fCmd=92.0 | fExc=76.34 Hz | X1=0.4477 mm | X2=0.1636 mm | T=0.365 | fPicoX2=5.86 Hz | RMSa1=6.0370 g | RMSa2=3.3157 g | Sat=15/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2668 FilaCheia=0
+BLOCO 2145 | ponto=52 | fCmd=92.0 | fExc=6.00 Hz | X1=0.7025 mm | X2=0.5698 mm | T=0.811 | fPicoX2=5.86 Hz | RMSa1=6.0481 g | RMSa2=3.3294 g | Sat=20/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2669 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 52 | ComandoFREQ=92.00 Hz | fExc medida=29.50 Hz | Blocos=3
+X1(mesa)=0.7419 mm | X2(DUT)=0.4115 mm | T=X2/X1=0.555 | INVALIDO (SATUROU)
+---------------------------------
+BLOCO 2146 | ponto=-1 | fCmd=93.0 | fExc=6.49 Hz | X1=1.0951 mm | X2=0.4800 mm | T=0.438 | fPicoX2=6.84 Hz | RMSa1=6.4294 g | RMSa2=3.3066 g | Sat=43/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2672 FilaCheia=0
+SWEEP medindo ponto 53: comando 93.00 Hz (PWM=237)
+BLOCO 2147 | ponto=53 | fCmd=93.0 | fExc=6.00 Hz | X1=1.2792 mm | X2=0.9056 mm | T=0.708 | fPicoX2=5.86 Hz | RMSa1=6.4544 g | RMSa2=3.3044 g | Sat=40/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2673 FilaCheia=0
+BLOCO 2148 | ponto=53 | fCmd=93.0 | fExc=6.10 Hz | X1=1.2807 mm | X2=1.1011 mm | T=0.860 | fPicoX2=5.86 Hz | RMSa1=6.5455 g | RMSa2=3.2691 g | Sat=44/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2674 FilaCheia=0
+BLOCO 2149 | ponto=53 | fCmd=93.0 | fExc=6.24 Hz | X1=1.1065 mm | X2=0.1772 mm | T=0.160 | fPicoX2=9.77 Hz | RMSa1=6.4218 g | RMSa2=3.2806 g | Sat=40/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2675 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 53 | ComandoFREQ=93.00 Hz | fExc medida=6.11 Hz | Blocos=3
+X1(mesa)=1.2221 mm | X2(DUT)=0.7280 mm | T=X2/X1=0.596 | INVALIDO (SATUROU)
+---------------------------------
+BLOCO 2150 | ponto=-1 | fCmd=94.0 | fExc=6.53 Hz | X1=0.6773 mm | X2=0.8123 mm | T=1.199 | fPicoX2=5.86 Hz | RMSa1=7.0740 g | RMSa2=2.8452 g | Sat=57/0 | Falhas1=0 Falhas2=0 Atrasos=3 Descartes=2678 FilaCheia=0
+SWEEP medindo ponto 54: comando 94.00 Hz (PWM=240)
+BLOCO 2151 | ponto=54 | fCmd=94.0 | fExc=6.86 Hz | X1=0.8218 mm | X2=1.2454 mm | T=1.515 | fPicoX2=5.86 Hz | RMSa1=7.0140 g | RMSa2=2.7721 g | Sat=57/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2679 FilaCheia=0
+BLOCO 2152 | ponto=54 | fCmd=94.0 | fExc=78.38 Hz | X1=0.5313 mm | X2=0.0813 mm | T=0.153 | fPicoX2=5.86 Hz | RMSa1=7.0571 g | RMSa2=2.8380 g | Sat=60/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2680 FilaCheia=0
+SWEEP PARADO: varredura concluida
+BLOCO 2153 | ponto=54 | fCmd=94.0 | fExc=6.03 Hz | X1=0.5892 mm | X2=0.8396 mm | T=1.425 | fPicoX2=6.84 Hz | RMSa1=7.0574 g | RMSa2=2.8492 g | Sat=60/0 | Falhas1=0 Falhas2=0 Atrasos=1 Descartes=2681 FilaCheia=0
+----- RESULTADO PONTO SWEEP -----
+Ponto 54 | ComandoFREQ=94.00 Hz | fExc medida=30.42 Hz | Blocos=3
+X1(mesa)=0.6474 mm | X2(DUT)=0.7221 mm | T=X2/X1=1.115 | INVALIDO (SATUROU)
+---------------------------------
+========== RESULTADO FINAL DO SWEEP ==========
+Faixa 40.0-94.0 Hz passo 1.0 | pontos=55 | COMPLETO
+i | fCmd  | fMed  | X1 mm  | X2 mm  | T     | ok
+0 |  40.0 |   6.7 | 0.0144 | 0.0152 | 1.055 | N
+1 |  41.0 |   6.5 | 0.0111 | 0.0120 | 1.079 | N
+2 |  42.0 |   6.1 | 0.0151 | 0.0145 | 0.965 | N
+3 |  43.0 |   6.5 | 0.0388 | 0.0420 | 1.084 | N
+4 |  44.0 |   6.6 | 0.0131 | 0.0130 | 0.994 | N
+5 |  45.0 |   6.7 | 0.0105 | 0.0126 | 1.204 | N
+6 |  46.0 |  16.2 | 0.0483 | 0.0191 | 0.395 | N
+7 |  47.0 |  26.4 | 0.0492 | 0.0230 | 0.468 | N
+8 |  48.0 |  38.0 | 0.0545 | 0.0062 | 0.114 | S
+9 |  49.0 |  17.4 | 0.0783 | 0.0310 | 0.396 | S
+10 |  50.0 |  29.5 | 0.0850 | 0.0244 | 0.287 | S
+11 |  51.0 |  30.3 | 0.0749 | 0.0402 | 0.537 | S
+12 |  52.0 |  18.8 | 0.1162 | 0.0564 | 0.485 | S
+13 |  53.0 |  19.3 | 0.1449 | 0.0711 | 0.491 | S
+14 |  54.0 |  20.3 | 0.1260 | 0.0547 | 0.434 | S
+15 |  55.0 |  19.8 | 0.1394 | 0.0548 | 0.393 | S
+16 |  56.0 |  48.1 | 0.0966 | 0.0072 | 0.074 | S
+17 |  57.0 |  34.8 | 0.1121 | 0.0604 | 0.538 | S
+18 |  58.0 |  20.8 | 0.1790 | 0.0481 | 0.268 | S
+19 |  59.0 |  21.7 | 0.1397 | 0.0676 | 0.484 | S
+20 |  60.0 |  21.3 | 0.1477 | 0.0571 | 0.386 | S
+21 |  61.0 |   6.7 | 0.2071 | 0.1171 | 0.565 | S
+22 |  62.0 |  37.8 | 0.1409 | 0.0476 | 0.337 | S
+23 |  63.0 |   6.2 | 0.1843 | 0.0797 | 0.432 | S
+24 |  64.0 |  22.6 | 0.2229 | 0.0792 | 0.355 | S
+25 |  65.0 |  22.9 | 0.1963 | 0.0710 | 0.362 | S
+26 |  66.0 |  40.0 | 0.1796 | 0.0388 | 0.216 | S
+27 |  67.0 |  41.1 | 0.1797 | 0.0630 | 0.351 | S
+28 |  68.0 |   7.1 | 0.2383 | 0.2015 | 0.846 | S
+29 |  69.0 |   6.6 | 0.2384 | 0.2841 | 1.192 | S
+30 |  70.0 |   6.3 | 0.2124 | 0.2112 | 0.994 | S
+31 |  71.0 |  24.5 | 0.2280 | 0.1442 | 0.632 | S
+32 |  72.0 |  24.9 | 0.4308 | 0.1364 | 0.317 | S
+33 |  73.0 |   6.4 | 0.2689 | 0.2207 | 0.821 | S
+34 |  74.0 |  25.0 | 0.2585 | 0.1469 | 0.568 | S
+35 |  75.0 |  43.9 | 0.2495 | 0.1220 | 0.489 | S
+36 |  76.0 |   6.2 | 0.4021 | 0.1935 | 0.481 | S
+37 |  77.0 |   7.4 | 0.3627 | 0.2714 | 0.748 | S
+38 |  78.0 |   6.3 | 0.3501 | 0.3495 | 0.998 | S
+39 |  79.0 |   6.4 | 0.3306 | 0.3976 | 1.202 | S
+40 |  80.0 |  26.7 | 0.3116 | 0.2579 | 0.828 | S
+41 |  81.0 |  26.2 | 0.4622 | 0.2751 | 0.595 | S
+42 |  82.0 |   6.5 | 0.4991 | 0.2755 | 0.552 | S
+43 |  83.0 |   6.9 | 0.4208 | 0.4375 | 1.040 | S
+44 |  84.0 |   6.7 | 0.5395 | 0.4150 | 0.769 | S
+45 |  85.0 |  27.2 | 0.7114 | 0.4136 | 0.581 | S
+46 |  86.0 |   6.8 | 0.3921 | 0.3734 | 0.952 | S
+47 |  87.0 |  28.2 | 0.3362 | 0.2369 | 0.705 | S
+48 |  88.0 |  28.0 | 0.7038 | 0.5264 | 0.748 | S
+49 |  89.0 |   7.3 | 0.4976 | 0.3308 | 0.665 | S
+50 |  90.0 |  29.0 | 0.6746 | 0.3898 | 0.578 | S
+51 |  91.0 |   7.2 | 0.6802 | 0.5622 | 0.826 | S
+52 |  92.0 |  29.5 | 0.7419 | 0.4115 | 0.555 | N
+53 |  93.0 |   6.1 | 1.2221 | 0.7280 | 0.596 | N
+54 |  94.0 |  30.4 | 0.6474 | 0.7221 | 1.115 | N
+Passo mais proximo da ressonancia: i=39 | fCmd=79.0 Hz | fMed=6.40 Hz | T=1.202
+Intervalo provavel da ressonancia: 6.3 a 26.7 Hz | fn estimada ~16.4 Hz
+==============================================
